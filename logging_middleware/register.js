@@ -5,11 +5,11 @@ const fs = require('fs');
 async function register() {
   try {
     const response = await axios.post('http://20.207.122.201/evaluation-service/register', {
-      email: "student@college.edu",
-      name: "Student Name",
-      rollNo: "RA2311026050088",
-      mobileNo: "9876543222",
-      githubUsername: "studentRA2311026050088",
+      email: "ma5309@srmist.edu.in",
+      name: "mohammed anaskhan",
+      rollNo: "ra2311026050008",
+      mobileNo: "9952230116",
+      githubUsername: "studentra2311026050008",
       accessCode: "QkbpxH"
     });
 
